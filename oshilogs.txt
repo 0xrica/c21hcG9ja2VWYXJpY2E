@@ -12,41 +12,51 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Varica =====
-[1]Varica      |23:30:10 | 01-12-2026| login OK @gvarica | score=3820 rank=2064
-[1]Varica      |23:30:10 | 01-12-2026| serverTime=2026-12-01T23:30:09.000Z local=2026-12-01T23:30:10.484Z
+[1]Varica      |17:56:21 | 02-12-2026| login OK @gvarica | score=3870 rank=1873
+[1]Varica      |17:56:21 | 02-12-2026| serverTime=2026-12-02T17:56:21.000Z local=2026-12-02T17:56:21.531Z
 --> [1]Varica menjalankan: Claim Daily
-[1]Varica      |23:30:12 | 01-12-2026| daily: OK +10 poin score=3830
---> [1]Varica menjalankan: Auto All Tasks (4 pending)
-[1]Varica      |23:30:14 | 01-12-2026| [1/4] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/gvarica/status/2127907718562083322
-[1]Varica      |23:30:14 | 01-12-2026| delay 10s...
-[1]Varica      |23:30:26 | 01-12-2026| [2/4] 826c8d44 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/gvarica/status/2127907771805888963
-[1]Varica      |23:30:26 | 01-12-2026| delay 10s...
-[1]Varica      |23:30:38 | 01-12-2026| [3/4] 72965619 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/gvarica/status/2127907980608525147
-[1]Varica      |23:30:38 | 01-12-2026| delay 10s...
-[1]Varica      |23:30:50 | 01-12-2026| [4/4] 8d0673cc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/gvarica/status/2127907912921902106
-[1]Varica      |23:30:50 | 01-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Varica      |23:30:51 | 01-12-2026| [1/1] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2127700602088309 | proof=https://x.com/gvarica/status/2127907803723533669
+[1]Varica      |17:56:23 | 02-12-2026| daily: OK +10 poin score=3880
+--> [1]Varica menjalankan: Auto All Tasks (9 pending)
+[1]Varica      |17:56:24 | 02-12-2026| [1/9] 19e0cd6e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"19e0cd6e-f499-4f51-80f1-8583d5f43579","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212818181903628 | proof=https://x.com/gvarica/status/2128186208192620619
+[1]Varica      |17:56:24 | 02-12-2026| delay 10s...
+[1]Varica      |17:56:36 | 02-12-2026| [2/9] d0bee7be (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"19e0cd6e-f499-4f51-80f1-8583d5f43579","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212818181903628 | proof=https://x.com/gvarica/status/2128186058428344655
+[1]Varica      |17:56:36 | 02-12-2026| delay 10s...
+[1]Varica      |17:56:47 | 02-12-2026| [3/9] 4dbb399e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"19e0cd6e-f499-4f51-80f1-8583d5f43579","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212818181903628 | proof=https://x.com/gvarica/status/2128186352156888053
+[1]Varica      |17:56:47 | 02-12-2026| delay 10s...
+[1]Varica      |17:56:59 | 02-12-2026| [4/9] 29889954 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"19e0cd6e-f499-4f51-80f1-8583d5f43579","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212818181903628 | proof=https://x.com/gvarica/status/2128186119699571973
+[1]Varica      |17:56:59 | 02-12-2026| delay 10s...
+[1]Varica      |17:57:10 | 02-12-2026| [5/9] ff371c30 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"19e0cd6e-f499-4f51-80f1-8583d5f43579","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212818181903628 | proof=https://x.com/gvarica/status/2128186126188633151
+[1]Varica      |17:57:10 | 02-12-2026| delay 10s...
+[1]Varica      |17:57:22 | 02-12-2026| [6/9] a885951c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"19e0cd6e-f499-4f51-80f1-8583d5f43579","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212818181903628 | proof=https://x.com/gvarica/status/2128186354633571520
+[1]Varica      |17:57:22 | 02-12-2026| delay 10s...
+[1]Varica      |17:57:34 | 02-12-2026| [7/9] 00f2659d (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"19e0cd6e-f499-4f51-80f1-8583d5f43579","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212818181903628 | proof=https://x.com/gvarica/status/2128186278862628529
+[1]Varica      |17:57:34 | 02-12-2026| delay 10s...
+[1]Varica      |17:57:45 | 02-12-2026| [8/9] dffe85e8 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"19e0cd6e-f499-4f51-80f1-8583d5f43579","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212818181903628 | proof=https://x.com/gvarica/status/2128186515998073663
+[1]Varica      |17:57:45 | 02-12-2026| delay 10s...
+[1]Varica      |17:57:57 | 02-12-2026| [9/9] 38886cc5 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"19e0cd6e-f499-4f51-80f1-8583d5f43579","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212818181903628 | proof=https://x.com/gvarica/status/2128186350037322171
+[1]Varica      |17:57:57 | 02-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Varica      |17:57:58 | 02-12-2026| [1/1] 19e0cd6e (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"19e0cd6e-f499-4f51-80f1-8583d5f43579","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2128181819036287 | proof=https://x.com/gvarica/status/2128186637099772730
 --> [1]Varica menjalankan: Watch Anime
-[1]Varica      |23:30:52 | 01-12-2026| watch: semua video sudah completed
+[1]Varica      |17:57:58 | 02-12-2026| watch: semua video sudah completed
 --> [1]Varica menjalankan: Read Article
-[1]Varica      |23:30:52 | 01-12-2026| news: 35/35 artikel selesai dibaca
-[1]Varica      |23:30:53 | 01-12-2026| mint eligibility: {"userId":"1718022342025379840","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@gvarica","status":"submitted","revision":"98e40e2d-8c25-4252-ada8-715c303a90f1",
-[1]Varica      |23:30:53 | 01-12-2026| news: semua artikel sudah dibaca
+[1]Varica      |17:57:59 | 02-12-2026| news: 35/35 artikel selesai dibaca
+[1]Varica      |17:57:59 | 02-12-2026| mint eligibility: {"userId":"1718022342025379840","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@gvarica","status":"submitted","revision":"98e40e2d-8c25-4252-ada8-715c303a90f1",
+[1]Varica      |17:57:59 | 02-12-2026| news: semua artikel sudah dibaca
 --> [1]Varica menjalankan: Quiz Anime
 --> [1]Varica menjalankan: Music Missions (realtime, bisa lama!)
-[1]Varica      |23:30:56 | 01-12-2026| music: kedua misi sudah tercapai, stop
-[1]Varica      |23:30:56 | 01-12-2026| mission music-listens-10: sudah diklaim
-[1]Varica      |23:30:56 | 01-12-2026| mission music-minutes-30: sudah diklaim
-[1]Varica      |23:30:56 | 01-12-2026| mission anime-completed-3: sudah diklaim
+[1]Varica      |17:58:00 | 02-12-2026| music: kedua misi sudah tercapai, stop
+[1]Varica      |17:58:01 | 02-12-2026| mission music-listens-10: sudah diklaim
+[1]Varica      |17:58:01 | 02-12-2026| mission music-minutes-30: sudah diklaim
+[1]Varica      |17:58:01 | 02-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Varica menjalankan: Claim Missions
-[1]Varica      |23:30:57 | 01-12-2026| mission music-listens-10: sudah diklaim
-[1]Varica      |23:30:57 | 01-12-2026| mission music-minutes-30: sudah diklaim
-[1]Varica      |23:30:57 | 01-12-2026| mission anime-completed-3: sudah diklaim
+[1]Varica      |17:58:01 | 02-12-2026| mission music-listens-10: sudah diklaim
+[1]Varica      |17:58:01 | 02-12-2026| mission music-minutes-30: sudah diklaim
+[1]Varica      |17:58:01 | 02-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Varica menjalankan: Check Eligibility
 
 --- eligibility [1]Varica ---
-  @gvarica | score=3820 rank=2064
-  tasks    [################----] 18/22
+  @gvarica | score=3870 rank=1873
+  tasks    [###########---------] 11/20
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -57,17 +67,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Varica menjalankan: Read Manga
-[1]Varica      |23:30:59 | 01-12-2026| manga: 0/13 chapter belum completed
+[1]Varica      |17:58:03 | 02-12-2026| manga: 0/13 chapter belum completed
 --> [1]Varica menjalankan: Get Gift
-[1]Varica      |23:31:02 | 01-12-2026| gift: 3/12 belum diterima
-[1]Varica      |23:31:02 | 01-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Varica      |23:31:05 | 01-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Varica      |23:31:08 | 01-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Varica      |17:58:05 | 02-12-2026| gift: 3/12 belum diterima
+[1]Varica      |17:58:05 | 02-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Varica      |17:58:08 | 02-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Varica      |17:58:10 | 02-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Varica menjalankan: Setup Profile
-[1]Varica      |23:31:11 | 01-12-2026| profile: bio="https://x.com/gvarica" fav=mony rewardAt=1791687852
-[1]Varica      |23:31:11 | 01-12-2026| profile: bonus sudah diklaim, skip
+[1]Varica      |17:58:13 | 02-12-2026| profile: bio="https://x.com/gvarica" fav=mony rewardAt=1791687852
+[1]Varica      |17:58:13 | 02-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Varica menjalankan: Bind Wallet
-[1]Varica      |23:31:11 | 01-12-2026| wallet: sudah terikat HjwtYNjd96... (solana)
+[1]Varica      |17:58:14 | 02-12-2026| wallet: sudah terikat HjwtYNjd96... (solana)
 
 == RINGKASAN ==
-- Varica: daily=claimed | tasks OK 5/5 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Varica: daily=claimed | tasks OK 10/10 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
